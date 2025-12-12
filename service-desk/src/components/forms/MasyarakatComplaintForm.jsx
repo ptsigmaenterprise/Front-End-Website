@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { MapPin, Calendar, Paperclip, X } from "lucide-react";
 import FormSelectField from "./FormSelectField.jsx";
 import ResponsePopup from "../ui/ResponsePopup.jsx";
+import ConfirmationPopup from "../ui/ConfirmationPopup.jsx";
 import useCurrentLocation from "../../hooks/useCurrentLocation.js";
 
 const INCIDENT_CREATE_ENDPOINT =
@@ -113,6 +114,7 @@ export default function MasyarakatComplaintForm({ isDarkMode = false }) {
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [showPopup, setShowPopup] = React.useState(false);
   const [popupData, setPopupData] = React.useState({});
+  const [showConfirmation, setShowConfirmation] = React.useState(false);
   const [assetOptions, setAssetOptions] = React.useState([]);
   const [isLoadingAssets, setIsLoadingAssets] = React.useState(false);
   const { locationText, isLocating, locationError, requestLocation } =
@@ -228,8 +230,13 @@ export default function MasyarakatComplaintForm({ isDarkMode = false }) {
     setFormValues((prev) => ({ ...prev, attachment: null }));
   };
 
-  const handleSubmit = async (event) => {
+  const handleSubmit = (event) => {
     event.preventDefault();
+    setShowConfirmation(true);
+  };
+
+  const processSubmit = async () => {
+    setShowConfirmation(false);
     setIsSubmitting(true);
 
     const externalUser = JSON.stringify({
@@ -581,6 +588,15 @@ export default function MasyarakatComplaintForm({ isDarkMode = false }) {
         <ResponsePopup
           {...popupData}
           onClose={() => setShowPopup(false)}
+          isDarkMode={isDarkMode}
+        />
+      )}
+      {showConfirmation && (
+        <ConfirmationPopup
+          title="Konfirmasi Submit"
+          message="Apakah Anda yakin ingin mengirimkan pengaduan ini? Pastikan semua data sudah benar."
+          onConfirm={processSubmit}
+          onCancel={() => setShowConfirmation(false)}
           isDarkMode={isDarkMode}
         />
       )}

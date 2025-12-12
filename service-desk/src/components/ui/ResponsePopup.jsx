@@ -51,12 +51,12 @@ export default function ResponsePopup({
 
   return (
     <div
-      className={`fixed inset-0 z-50 overflow-y-auto transition-colors duration-300 ${
+      className={`fixed inset-0 z-50 flex items-center justify-center transition-colors duration-300 ${
         show ? "bg-slate-900/30 backdrop-blur-sm" : "bg-transparent"
       }`}
       onClick={handleClose}
     >
-      <div className="flex min-h-screen items-center justify-center px-4 py-8">
+      <div className="px-4 py-8">
         <div
           onClick={(e) => e.stopPropagation()}
           className={`w-full max-w-sm rounded-2xl p-6 text-center shadow-2xl transition-all duration-300 ease-in-out ${

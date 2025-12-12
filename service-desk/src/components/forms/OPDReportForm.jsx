@@ -5,6 +5,7 @@ import FormSelectField from "./FormSelectField.jsx";
 import { createIncident } from "../../services/incidentService.js";
 import { createRequest } from "../../services/requestService.js";
 import ResponsePopup from "../ui/ResponsePopup.jsx";
+import ConfirmationPopup from "../ui/ConfirmationPopup.jsx";
 import { decodeJwt } from "../../utils/jwt.js";
 import useCurrentLocation from "../../hooks/useCurrentLocation.js";
 
@@ -277,6 +278,7 @@ export default function OPDReportForm({ isDarkMode = false }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showPopup, setShowPopup] = useState(false);
   const [popupData, setPopupData] = useState({});
+  const [showConfirmation, setShowConfirmation] = useState(false);
 
   useEffect(() => {
     const isIncidentReport = reportType === "pengaduan";
@@ -618,8 +620,13 @@ export default function OPDReportForm({ isDarkMode = false }) {
     setReportType("pengaduan");
   };
 
-  const handleSubmit = async (event) => {
+  const handleSubmit = (event) => {
     event.preventDefault();
+    setShowConfirmation(true);
+  };
+
+  const processSubmit = async () => {
+    setShowConfirmation(false);
     setIsSubmitting(true);
 
     try {
@@ -1405,6 +1412,15 @@ export default function OPDReportForm({ isDarkMode = false }) {
         <ResponsePopup
           {...popupData}
           onClose={handleClosePopup}
+          isDarkMode={isDarkMode}
+        />
+      )}
+      {showConfirmation && (
+        <ConfirmationPopup
+          title="Konfirmasi Submit"
+          message="Apakah Anda yakin ingin mengirimkan laporan ini? Pastikan semua data sudah benar."
+          onConfirm={processSubmit}
+          onCancel={() => setShowConfirmation(false)}
           isDarkMode={isDarkMode}
         />
       )}
