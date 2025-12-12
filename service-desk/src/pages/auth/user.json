@@ -1,0 +1,60 @@
+{
+    "email":"admin@diskominfo.go.id",
+    "password":"pass"
+}
+
+{
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1N2RhOGQ1ZC1jMDg0LTRmNmYtOTgwZC02Y2IxYmNmMjlhODkiLCJlbWFpbCI6ImFkbWluQGRpc2tvbWluZm8uZ28uaWQiLCJuYW1lIjoiSWNod2FuIiwicm9sZSI6eyJyb2xlX2lkIjoiODZlYmZhZmMtNWEwMy00MGI4LWJlYjQtM2E2Y2ExZTJkMTBjIiwicm9sZV9uYW1lIjoiYWRtaW5fZGlza29taW5mbyJ9LCJudW1iZXJfcGhvbmUiOm51bGwsImRlcGFydG1lbnQiOnsiZGVwYXJ0bWVudF9pZCI6ImVlNjY4ZTAyLTcyM2QtNGEwMy04ZDExLTdhMmI4NGY0MTI1OCIsImRlcGFydG1lbnRfbmFtZSI6IkRpbmFzIEtvbXVuaWthc2kgZGFuIEluZm9ybWF0aWthIn0sImRpdmlzaW9uIjpudWxsLCJzZWN0aW9uIjpudWxsLCJza2lsbHMiOltdLCJpYXQiOjE3NjA3MDg0MzcsImV4cCI6MTc2MDc5NDgzN30.6TIRwKVN9hYfmY_Vl3FE0dwvEK8oRQ2YI30LdC1_9s0",
+    "user": {
+        "user_id": "57da8d5d-c084-4f6f-980d-6cb1bcf29a89",
+        "nip": "2831041242",
+        "email": "admin@diskominfo.go.id",
+        "role": {
+            "role_id": "86ebfafc-5a03-40b8-beb4-3a6ca1e2d10c",
+            "role_name": "admin_diskominfo"
+        },
+        "name": "Ichwan",
+        "phone_number": null,
+        "department": {
+            "department_id": "ee668e02-723d-4a03-8d11-7a2b84f41258",
+            "department_name": "Dinas Komunikasi dan Informatika"
+        },
+        "division": null,
+        "section": null,
+        "spv": null,
+        "skills": []
+    }
+}
+
+{
+    "email":"seksi1@diskominfo.go.id",
+    "password":"12345678"
+}
+
+{
+    "message": "Login successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlNmNkZGY1OS1lMWI4LTQxNDctOTlkMy03OTBkN2Y0Y2IyNDEiLCJlbWFpbCI6InNla3NpMUBkaXNrb21pbmZvLmdvLmlkIiwibmFtZSI6IkF1ZHJleSIsInJvbGUiOnsicm9sZV9pZCI6IjE3N2NiNTU0LTNlYjUtNDNiOS05ZjE5LWEyOWNlYTY5MjYwZSIsInJvbGVfbmFtZSI6Imthc2kifSwibnVtYmVyX3Bob25lIjpudWxsLCJkZXBhcnRtZW50Ijp7ImRlcGFydG1lbnRfaWQiOiJlZTY2OGUwMi03MjNkLTRhMDMtOGQxMS03YTJiODRmNDEyNTgiLCJkZXBhcnRtZW50X25hbWUiOiJEaW5hcyBLb211bmlrYXNpIGRhbiBJbmZvcm1hdGlrYSJ9LCJkaXZpc2lvbiI6IjgyOTczNDA2LTE4ODctNGEwZS1iMGYzLTczOWIxYjkwYmM4MiIsInNlY3Rpb24iOm51bGwsInNraWxscyI6W10sImlhdCI6MTc2MDcwODYxMiwiZXhwIjoxNzYwNzk1MDEyfQ.JzEMgKplYFPQgHGdljUBtCaIlLRxgwy6F0rRpaDMHFw",
+    "user": {
+        "user_id": "e6cddf59-e1b8-4147-99d3-790d7f4cb241",
+        "nip": "349234893999",
+        "email": "seksi1@diskominfo.go.id",
+        "role": {
+            "role_id": "177cb554-3eb5-43b9-9f19-a29cea69260e",
+            "role_name": "kasi"
+        },
+        "name": "Audrey",
+        "phone_number": null,
+        "department": {
+            "department_id": "ee668e02-723d-4a03-8d11-7a2b84f41258",
+            "department_name": "Dinas Komunikasi dan Informatika"
+        },
+        "division": {
+            "division_id": "82973406-1887-4a0e-b0f3-739b1b90bc82",
+            "division_name": "bidang 1"
+        },
+        "section": null,
+        "spv": null,
+        "skills": []
+    }
+}
